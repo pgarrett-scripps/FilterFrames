@@ -51,7 +51,7 @@ def _get_lines(file_input: FileTypes) -> Generator[str, None, None]:
     else:
         try:
             for line in file_input:
-                yield line.decode("UTF-8").rstrip("\n")  # ty: ignore[unresolved-attribute]
+                yield line.decode("UTF-8").rstrip("\n")  # ty: ignore[missing-attribute]
         except (AttributeError, TypeError, UnicodeDecodeError) as exc:
             raise ValueError(f"Unsupported input type: {type(file_input)}") from exc
 
