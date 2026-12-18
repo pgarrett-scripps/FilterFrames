@@ -1,11 +1,14 @@
-![example workflow](https://github.com/pgarrett-scripps/FilterFrames/actions/workflows/python-package.yml/badge.svg)
-![example workflow](https://github.com/pgarrett-scripps/FilterFrames/actions/workflows/pylint.yml/badge.svg)
+[![CI](https://github.com/pgarrett-scripps/FilterFrames/actions/workflows/python-package.yml/badge.svg)](https://github.com/pgarrett-scripps/FilterFrames/actions/workflows/python-package.yml)
+[![PyPI](https://img.shields.io/pypi/v/filterframes.svg)](https://pypi.org/project/filterframes/)
 
 # filterframes
 
 filterframes is a Python package that provides an easy way to parse and manipulate DTASelect filter 
 files using pandas. The package allows you to read DTASelect-filter.txt files, create peptide and protein dataframes, 
 modify the dataframes, and write the modified dataframes back to a new DTASelect-filter.txt file. 
+(DTASelect-filter is the output of the IP2 / DTASelect pipeline.)
+
+For object-level parsing of DTASelect-filter, MS2, SQT and Census files, see [serenipy](https://github.com/pgarrett-scripps/serenipy).
 
 ### Note on dataframe columns:
 
@@ -26,7 +29,7 @@ You can also install filterframes locally:
 
 ```sh
 git clone https://github.com/pgarrett-scripps/FilterFrames.git
-cd filterframes
+cd FilterFrames
 pip install .
 ```
 
